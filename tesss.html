@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contoh CSS Box Model</title>
+  <style>
+    /* Style untuk halaman */
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background-color: #eef6ff; /* Warna latar belakang halaman */
+    }
+
+    /* Header */
+    header {
+      background: linear-gradient(to right, #00bcd4, #3f51b5); /* Biru muda → biru tua */
+      color: white;
+      text-align: center;
+      padding: 20px;
+      font-size: 24px;
+      font-weight: bold;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    }
+
+    /* Card */
+    .card {
+      background-color: #ffffff; /* Putih bersih */
+      border: 2px solid #3f51b5; /* Border biru */
+      border-radius: 12px;
+      padding: 20px;
+      margin: 20px auto;
+      width: 80%;
+      max-width: 600px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    }
+
+    .card h3 {
+      margin-top: 0;
+      color: #3f51b5;
+    }
+
+    /* Tombol */
+    button {
+      background-color: #00bcd4;
+      color: white;
+      padding: 10px 16px;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      margin-top: 10px;
+      font-weight: bold;
+      box-shadow: 0 2px 5px rgba(0, 0, 0, 0.15);
+    }
+
+    button:focus {
+      outline: 3px dashed #ff4081; /* Outline pink */
+    }
+
+    button:hover {
+      background-color: #0097a7; /* Biru lebih gelap saat hover */
+    }
+  </style>
+</head>
+<body>
+
+  <header>Contoh CSS Box Model</header>
+
+  <section class="card">
+    <h3>Judul Card</h3>
+    <p>Ini adalah contoh kotak dengan margin di luar section, border di sekelilingnya, padding di dalamnya, dan outline yang muncul ketika tombol fokus.</p>
+    <button>Klik Saya</button>
+  </section>
+
+  <section class="card">
+    <h3>Card Kedua</h3>
+    <p>Card ini juga menggunakan pengaturan margin, border, dan padding yang sama.</p>
+    <button>Klik Saya</button>
+  </section>
+
+</body>
+</html>
